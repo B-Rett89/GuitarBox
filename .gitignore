@@ -1,0 +1,10 @@
+host/
+__pycache__/
+*.gbox
+*.mp3
+*.wav
+!Marshall-DI.wav
+!Listening/*.wav
+*.user
+*.pdb
+.vs/

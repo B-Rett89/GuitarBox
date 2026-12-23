@@ -1,0 +1,4 @@
+mode 0 : 128-frame compute ms median 0.155 p99 0.163 max 0.170 peak 4%
+mode 1 : 128-frame compute ms median 0.163 p99 0.210 max 0.219 peak 25%
+mode 2 : 128-frame compute ms median 0.167 p99 0.213 max 0.223 peak 51%
+mode 3 : 128-frame compute ms median 0.387 p99 0.461 max 0.624 peak 18%
